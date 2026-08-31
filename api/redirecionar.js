@@ -27,7 +27,7 @@ const bancoDeDadosMock = {
 const SECRET_KEY = process.env.JWT_SECRET || 'minha_chave_super_secreta_teste';
 
 // URL do seu Portal360 de teste
-const URL_PORTAL360 = 'https://meu-portal360-teste.vercel.app/receber-token';
+const URL_PORTAL360 = 'https://360.anapolis.go.gov.br/dashboard/economia/itbi/auditoria';
 
 // 2. FUNÇÃO PRINCIPAL (Executada quando o link é acessado)
 export default function handler(req, res) {
