@@ -1,7 +1,7 @@
 import jwt from 'jsonwebtoken';
 
 // 1. SIMULAÇÃO DO BANCO DE DADOS
-// Na versão final, você fará um "SELECT * FROM notificacoes WHERE codigo = ?"
+
 const bancoDeDadosMock = {
   'sbt-rwy-valido': {
     cnpj: '11222333000199',
@@ -27,7 +27,7 @@ const bancoDeDadosMock = {
 const SECRET_KEY = process.env.JWT_SECRET || 'minha_chave_super_secreta_teste';
 
 // URL do seu Portal360 de teste
-const URL_PORTAL360 = 'https://360.anapolis.go.gov.br/dashboard/economia/itbi/auditoria';
+const URL_PORTAL360 = 'http://localhost:3000/regularizacao-issqn';
 
 // 2. FUNÇÃO PRINCIPAL (Executada quando o link é acessado)
 export default function handler(req, res) {
